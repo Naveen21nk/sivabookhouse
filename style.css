@@ -1,0 +1,256 @@
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Fjalla+One&family=Saira:ital,wght@0,100..900;1,100..900&family=Satisfy&display=swap');
+
+:root {
+    /*-------------------------font families-------------------------*/
+    --ff-primary: "Alan Sans", sans-serif;
+    --ff-secondary: "Saira", sans-serif;
+    --ff-design: "Satisfy", cursive;
+    --ff-brand: "Fjalla One", sans-serif;
+
+    /*-------------------------colors-------------------------*/
+    --clr-white: #fff;
+    --clr-dark: #333;
+    --clr-grey-1: #102a42;
+    --clr-grey-2: #617d98;
+    --grey-3: #f1f5f8;
+    --clr-primary: #f53b57;
+    --clr-primary-light: #f7657b;
+    --clr-secondary: #e9b949;
+
+    --transition: all 0.3s linear;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*--------------------GLOBAL CSS Start  -------------------*/
+a { 
+    text-decoration: none;
+}
+
+img{
+    width: 100%;
+    display: block;
+}
+
+h1,
+h2,
+h3,
+h4{
+   text-transform: capitalize;
+   line-height:1.25;
+   margin-bottom: 0.75rem;    
+}
+
+h1 {
+    font-size: 3rem;
+}
+h2{
+    font-size: 2rem;
+}
+h3{
+    font-size: 1.5rem;
+}
+h4{
+    font-size: 0.88rem;
+}
+p{
+  margin-bottom: 0.75rem;    
+
+}
+
+.btn {
+    text-transform: uppercase;
+    background: var(--clr-primary);
+    color: var(--clr-white);
+    padding: 0.375rem 0.75rem;
+    letter-spacing: 1px;
+    display: inline-block;
+    font-size: 0.875rem;
+    border-radius: 0.25rem;
+    border: 2px solid var(--clr-primary);
+    cursor: pointer;
+    transition: var(--transition);
+    background-color: var(--clr-primary);
+
+}
+ 
+body {
+    font-family: var(--ff-primary);
+    font-size: 1rem;
+    color: var(--clr-grey-1);
+    background-color: var(--clr-white);
+    line-height: 1.6;
+}
+/*--------------------GLOBAL CSS END  -------------------*/
+
+
+/*--------------------navigation bar Start-------------------*/
+.nav-btn svg{
+    fill: #f58999;
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    cursor: pointer;
+}
+
+#nav-check{
+    display: none;
+}
+
+#nav-check:checked ~ .navbar {
+    transform: translateX(0);
+    transition: var(--transition);
+}
+
+.navbar {
+    position: fixed;
+    background-color: 
+    #000000b9;
+    top:0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transform: translateX(-100%);
+    transition: var(--transition);
+}
+
+.navbar h3{
+    padding: 1rem;
+    color: white;
+    font-size: 1.7rem;
+    text-align: center;
+    font-weight: 700;
+    color: transparent;
+    background-image: linear-gradient(180deg,var(--clr-primary) 0.5%,var(--clr-secondary));
+    background-clip: text;
+    margin-bottom: -1rem;
+}
+ 
+.nav-logo {
+    width: 700px; /* Reduce the width to 80px */
+    height: auto; /* Maintain the aspect ratio */
+    display: block;
+    margin: 0 auto; /* Center the logo horizontally */
+} 
+
+.navbar-header img {
+    width: 100px;
+    margin: 0 auto; /* Center the logo horizontally */
+}
+
+.nav-close {
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    cursor: pointer;
+}
+
+.nav-close svg {
+    cursor: pointer;
+    fill: var(--clr-dark);
+    transition: var(--transition);
+}
+
+.nav-close:hover svg {
+    fill: var(--clr-white);
+}
+
+.nav-items {
+    list-style-type: none;
+}
+
+.nav-link {
+    display: block;
+    text-transform: uppercase;
+    color: var(--clr-white);
+    font-size: 1.2rem;
+    padding: 0.75rem 1rem;
+    letter-spacing: 0.5px;
+    transition: var(--transition);
+}
+
+.nav-link:hover {
+   background-color: var(--clr-primary-light);
+   padding-left: 1.5rem;
+   border-left: 0.5rem solid var(--clr-secondary);
+}
+
+@media screen and (min-width: 750px) {
+    .navbar{
+        width: 35%;
+        max-width: 25rem;
+    }
+}
+/*--------------------navigation bar End  -------------------*/
+
+/*--------------------------- Banner start -------------------*/
+.header {
+    min-height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.25)) ,url("images/banner-image.jpg") center/cover no-repeat fixed;
+} 
+
+.banner {
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+.banner h1 {
+    font-family: var(--ff-design);
+    size: 400px;
+    color: transparent;
+    background-image: linear-gradient(180deg,var(--clr-primary), var(--clr-secondary));
+    background-clip: text;
+}
+
+.banner h3 {
+    font-family: var(--ff-design);
+    color: #ffd8d8e7;
+    margin-top: 5rem;
+    text-shadow: 5px 10px 5px rgba(0, 0, 0, 1.712); /* Add shadow */
+}
+
+/*--------------------------- Banner End -------------------*/  
+
+/*--------------------------- Feature Start-------------------*/  
+.feature {
+    padding: 2.5rem 0;
+    text-align: center;
+}
+
+.feature {
+    background-color: var(--grey-3);
+    cursor: pointer;
+    transition: var(--transition);
+    padding: 2.5rem;
+
+}
+
+.feature-icon svg {
+    transition: var(--transition);
+
+}
+.feature-title {
+text-transform: uppercase;
+}
+
+.feature-text {
+    color: var(--clr-grey-2);
+    max-width: 17rem;
+    margin: 0 auto;
+}
+
+.feature:hover {
+    background-color: var(--clr-white);
+    box-shadow: 0 2px var(--clr-primary);
+
+}
+
+
+/*--------------------------- Feature End  ---------------*/  
